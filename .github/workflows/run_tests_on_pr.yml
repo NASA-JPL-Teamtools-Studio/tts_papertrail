@@ -13,4 +13,4 @@ jobs:
   call-shared-tests:
     uses: NASA-JPL-Teamtools-Studio/tts_ci_cd/.github/workflows/run_tests_on_pr.yml@v0.3.9
     with:
-      package_name: tts_papertrail
+      package_name: tts_papertrail      enforce_agentic_standards: true
